@@ -4,12 +4,11 @@
 
 I bridge the gap between high-performance frontend interfaces and resilient cloud infrastructure. Currently, I am focused on building scalable **Next.js** applications and optimizing **Cloud-Native** environments.
 
-- 🔭 **Currently:** Consulting at **Spearhead Technologies**, leading frontend implementation for Laravel-based ecosystems.
+- 🔭 **Currently:** leading frontend implementation for Laravel-based ecosystems.
 - ☁️ **Expertise:** AWS Certified Cloud Practitioner & KCNA (Kubernetes and Cloud Native Associate).
-- 🛠️ **Past Impact:** Built secure billing systems for Kisumu County and scalable admin dashboards at Skylab Systems.
+- 🛠️ **Past Impact:** Built secure billing systems for Kisumu County
 
 🚀 **Key Projects**
-- **[E-Commerce Modernization](https://arnoldkebaso.github.io/E-commerce-website/)**: A high-performance clothes showcase built with modern web standards.
 - **[Portfolio](https://arnoldkebaso.netlify.app/)**: A deep dive into my full-stack and SRE journey.
 
 📫 **Get in touch**
