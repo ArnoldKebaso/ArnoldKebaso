@@ -4,7 +4,7 @@
 
 I bridge the gap between high-performance frontend interfaces and resilient cloud infrastructure. Currently, I am focused on building scalable **Next.js** applications and optimizing **Cloud-Native** environments.
 
-- 🔭 **Currently:** leading frontend implementation for Laravel-based ecosystems.
+- 🔭 **Role:** leading frontend implementation for Laravel-based ecosystems.
 - ☁️ **Expertise:** AWS Certified Cloud Practitioner & KCNA (Kubernetes and Cloud Native Associate).
 - 🛠️ **Past Impact:** Built secure billing systems for Kisumu County
 
